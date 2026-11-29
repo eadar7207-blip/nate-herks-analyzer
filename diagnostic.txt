@@ -1,7 +1,7 @@
-# Run 2026-11-29 08:01 UTC
+# Run 2026-11-29 16:44 UTC
 ```
 === RSS probe ===
-HTTP 200 size=32566
+HTTP 200 size=31151
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
  <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC2ojq-nuP8ceeHqiroeKhBA"/>
@@ -10,38 +10,54 @@ HTTP 200 size=32566
  <title>Nate Herk | AI 
 --- analyzer output ---
 🎬 Nate Herks Video Analyzer Started
-⏰ Time: 2026-11-29T08:00:11.597178
+⏰ Time: 2026-11-29T16:44:48.544247
    🔑 Using YouTube cookies for RSS feed (2995 chars)
-   RSS feed HTTP 200, 32566 bytes
+   RSS feed HTTP 200, 31151 bytes
    ✅ RSS feed returned 15 entries
 📺 Found 15 recent videos in feed
+   📅 oiGL80JVD80 published 2026-11-29 — NEW
+   📅 T8IReVFl-lM published 2026-11-29 — NEW
    📅 DfrKr4d8IRA published 2026-11-28 — NEW
    📅 5Yco9lHkNG8 published 2026-11-28 — NEW
    📅 9gZXj1dqp40 published 2026-11-27 — NEW
-   📅 Mrl_jKJ3VtA published 2026-11-25 — already processed
-   📅 YHRCFtHD5yo published 2026-11-25 — already processed
-📹 Found 3 new video(s)
+📹 Found 5 new video(s)
+
+🔍 Analyzing: I Gave Claude 100 Real Freelance Jobs...
+   🔑 Using YouTube cookies (2995 chars)
+   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
+⚠️  Transcript fetch failed for https://www.youtube.com/shorts/oiGL80JVD80: RequestBlocked: youtube_transcript_api._errors
+   🔄 Trying yt-dlp for transcript...
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] oiGL80JVD80: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
+⚠️  Could not get transcript
+
+🔍 Analyzing: I Gave Claude 100 Real Freelance Jobs (It Hit a Wa...
+   🔑 Using YouTube cookies (2995 chars)
+   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
+⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=T8IReVFl-lM: RequestBlocked: youtube_transcript_api._errors
+   🔄 Trying yt-dlp for transcript...
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] T8IReVFl-lM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
+⚠️  Could not get transcript
 
 🔍 Analyzing: I Tried to Make Claude Go Rogue 100 Times......
    🔑 Using YouTube cookies (2995 chars)
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
-⚠️  Transcript fetch failed for https://www.youtube.com/shorts/DfrKr4d8IRA: YouTubeRequestFailed: youtube_transcript_api._errors
+⚠️  Transcript fetch failed for https://www.youtube.com/shorts/DfrKr4d8IRA: RequestBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] DfrKr4d8IRA: Requested format is not available. Use --list-formats for a list of available formats
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] DfrKr4d8IRA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
 ⚠️  Could not get transcript
 
 🔍 Analyzing: I Tried to Make Claude Go Rogue 100 Times...
    🔑 Using YouTube cookies (2995 chars)
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
-⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=5Yco9lHkNG8: YouTubeRequestFailed: youtube_transcript_api._errors
+⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=5Yco9lHkNG8: RequestBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] 5Yco9lHkNG8: Requested format is not available. Use --list-formats for a list of available formats
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] 5Yco9lHkNG8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
 ⚠️  Could not get transcript
 
 🔍 Analyzing: I Grew a Faceless Instagram With Claude (Real Resu...
    🔑 Using YouTube cookies (2995 chars)
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
-⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=9gZXj1dqp40: YouTubeRequestFailed: youtube_transcript_api._errors
+⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=9gZXj1dqp40: RequestBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
    ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] 9gZXj1dqp40: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
 ⚠️  Could not get transcript
