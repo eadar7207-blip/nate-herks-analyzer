@@ -1,7 +1,7 @@
-# Run 2026-12-02 22:09 UTC
+# Run 2026-12-03 21:52 UTC
 ```
 === RSS probe ===
-HTTP 200 size=26875
+HTTP 200 size=27217
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
  <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC2ojq-nuP8ceeHqiroeKhBA"/>
@@ -10,17 +10,33 @@ HTTP 200 size=26875
  <title>Nate Herk | AI 
 --- analyzer output ---
 🎬 Nate Herks Video Analyzer Started
-⏰ Time: 2026-12-02T22:08:58.470124
+⏰ Time: 2026-12-03T21:52:30.617237
    🔑 Using YouTube cookies for RSS feed (2995 chars)
-   RSS feed HTTP 200, 26875 bytes
+   RSS feed HTTP 200, 27217 bytes
    ✅ RSS feed returned 15 entries
 📺 Found 15 recent videos in feed
+   📅 csuqL67z0iE published 2026-12-03 — NEW
+   📅 sljH_6ptzrI published 2026-12-03 — NEW
    📅 _gnKuGCk850 published 2026-12-02 — NEW
    📅 H2nWsau3ItE published 2026-12-02 — NEW
    📅 A_bVS6B_Ll8 published 2026-12-02 — NEW
-   📅 NtYOoa4MypA published 2026-12-01 — NEW
-   📅 2PfpYZjPAxM published 2026-12-01 — NEW
 📹 Found 5 new video(s)
+
+🔍 Analyzing: AI Just Changed the Rules of the Internet....
+   🔑 Using YouTube cookies (2995 chars)
+   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
+⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=csuqL67z0iE: RequestBlocked: youtube_transcript_api._errors
+   🔄 Trying yt-dlp for transcript...
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] csuqL67z0iE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
+⚠️  Could not get transcript
+
+🔍 Analyzing: Unfortunately, Never HItting Your Claude Limit is ...
+   🔑 Using YouTube cookies (2995 chars)
+   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
+⚠️  Transcript fetch failed for https://www.youtube.com/shorts/sljH_6ptzrI: RequestBlocked: youtube_transcript_api._errors
+   🔄 Trying yt-dlp for transcript...
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] sljH_6ptzrI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
+⚠️  Could not get transcript
 
 🔍 Analyzing: Get ChatGPT and Codex on your desktophttps://chatg...
    🔑 Using YouTube cookies (2995 chars)
@@ -44,22 +60,6 @@ HTTP 200 size=26875
 ⚠️  Transcript fetch failed for https://www.youtube.com/shorts/A_bVS6B_Ll8: RequestBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
    ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] A_bVS6B_Ll8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
-⚠️  Could not get transcript
-
-🔍 Analyzing: An entire outbound campaign with one prompt...
-   🔑 Using YouTube cookies (2995 chars)
-   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
-⚠️  Transcript fetch failed for https://www.youtube.com/shorts/NtYOoa4MypA: RequestBlocked: youtube_transcript_api._errors
-   🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] NtYOoa4MypA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
-⚠️  Could not get transcript
-
-🔍 Analyzing: Higgsfield Co-Founder: Anyone Can Make Money With ...
-   🔑 Using YouTube cookies (2995 chars)
-   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
-⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=2PfpYZjPAxM: RequestBlocked: youtube_transcript_api._errors
-   🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] 2PfpYZjPAxM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
 ⚠️  Could not get transcript
 ⚠️  No videos were successfully analyzed
 ```
