@@ -1,7 +1,7 @@
-# Run 2026-12-04 10:50 UTC
+# Run 2026-12-04 19:29 UTC
 ```
 === RSS probe ===
-HTTP 200 size=27217
+HTTP 200 size=27185
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
  <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC2ojq-nuP8ceeHqiroeKhBA"/>
@@ -10,15 +10,24 @@ HTTP 200 size=27217
  <title>Nate Herk | AI 
 --- analyzer output ---
 🎬 Nate Herks Video Analyzer Started
-⏰ Time: 2026-12-04T10:50:22.613198
+⏰ Time: 2026-12-04T19:29:13.830490
    🔑 Using YouTube cookies for RSS feed (2995 chars)
-   RSS feed HTTP 200, 27217 bytes
+   RSS feed HTTP 200, 27185 bytes
    ✅ RSS feed returned 15 entries
 📺 Found 15 recent videos in feed
+   📅 hdFfDdPXRVk published 2026-12-04 — NEW
    📅 csuqL67z0iE published 2026-12-03 — already processed
    📅 sljH_6ptzrI published 2026-12-03 — already processed
    📅 _gnKuGCk850 published 2026-12-02 — already processed
    📅 H2nWsau3ItE published 2026-12-02 — already processed
-   📅 A_bVS6B_Ll8 published 2026-12-02 — already processed
-✨ No new videos to analyze
+📹 Found 1 new video(s)
+
+🔍 Analyzing: 39 Essential Claude Code Tricks in Just 17 Minutes...
+   🔑 Using YouTube cookies (2995 chars)
+   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
+⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=hdFfDdPXRVk: RequestBlocked: youtube_transcript_api._errors
+   🔄 Trying yt-dlp for transcript...
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] hdFfDdPXRVk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
+⚠️  Could not get transcript
+⚠️  No videos were successfully analyzed
 ```
