@@ -1,3 +1,125 @@
+# Nate Herk Analysis — December 04, 2026
+
+## [AI Just Changed the Rules of the Internet](https://www.youtube.com/watch?v=csuqL67z0iE)
+*December 3, 2026*
+
+WHAT IT'S ABOUT
+
+Nate covers a structural shift: AI-generated content is flooding the web at scale, rewriting how search engines rank pages, what gets indexed, and how content discovery actually works. The rules of the internet — SEO, virality, trust signals — are changing faster than most practitioners realize.
+
+THE KEY POINTS
+
+- AI content generators are producing content faster than the web's existing ranking and trust infrastructure can filter
+- **Traditional SEO playbooks are breaking** — AI-powered search results are displacing organic listings across all major search engines
+- Real signal now travels through communities, newsletters, and direct channels — search-dependent reach is declining
+- **For practitioners the shift is clear**: relationship-based distribution wins while SEO-dependent marketing stalls
+- Content volume no longer equals authority — originality, specificity, and trust networks matter more
+
+THE METHOD OR FRAMEWORK
+
+The internet is bifurcating into two layers: AI-generated commodity content (fast to produce, low trust) and human-network-distributed content (slower to build, high trust). The winning strategy is to operate on the second layer — building direct channels, community authority, and relationship-based reach rather than SEO volume.
+
+HOW THIS APPLIES TO AI REAL ESTATE
+
+Property search and real estate content are directly in this disruption's path. AI-generated listing descriptions, neighborhood summaries, and market reports are flooding Zillow, Realtor.com, and brokerage sites. Agents who compete on content volume alone will lose ground. The winning play is relationship-based: AI-assisted outreach, community presence, and direct client channels. Use Claude to draft personalized messages at scale — not to generate generic content that looks like everything else online.
+
+ACTION STEP THIS WEEK
+
+Audit your clients' current marketing stack: how much depends on search traffic vs. direct relationship channels? For any client running SEO-dependent lead generation, start building a parallel direct-channel strategy now. The AI content flood is a business risk they may not see yet.
+
+BEST QUOTE
+
+"The internet didn't just get more content. The rules for what content means changed."
+
+---
+
+## [Unfortunately, Never Hitting Your Claude Limit Is Costing You](https://www.youtube.com/watch?v=H2nWsau3ItE)
+*December 2, 2026*
+
+WHAT IT'S ABOUT
+
+Nate delivers a counterintuitive insight: the goal isn't to never hit Claude's context limit — it's to understand why you're hitting it (or not). People who brag about never hitting their limit are often using Claude too cautiously. People who hit it constantly are burning tokens on context rot. This video teaches the middle path: deliberate session architecture.
+
+THE KEY POINTS
+
+- **Claude rereads the entire conversation history with every message** — this hidden behavior drives most token waste
+- The 1 million token context window is **insurance, not a target to fill**
+- **Context rot**: old, irrelevant messages cost tokens on every new message without adding value
+- Five core techniques: manual compaction, session chaining, sub-agents, markdown-to-context conversions, token dashboard
+- Claude auto-compacts at 95% context — but waiting for auto-compact is wasteful; proactive compaction at ~50–60% is better
+- Claude Code sessions operate on a **5-hour rolling window** plus weekly usage caps — both apply simultaneously
+
+THE METHOD OR FRAMEWORK
+
+Session management hierarchy:
+1. **Compact early** — manually compact when context starts to feel stale, not when Claude forces you to
+2. **Chain sessions** — break large projects into sessions with handoff summaries, not one infinite context
+3. **Use sub-agents** — isolate expensive subtasks into their own context windows
+4. **Build a token dashboard** — track spend in real time to catch runaway sessions early
+5. **Convert to markdown** — write working state to files and reload selectively, not via full history
+
+HOW THIS APPLIES TO AI REAL ESTATE
+
+Real estate agent workflows are especially prone to context rot: a Claude session that starts with property research, drifts into email drafting, and ends with CMA generation is burning tokens rereading all three topics on every message. Build your agents with clear session boundaries — one session per task type, not one marathon session per client. For client-facing agents, sub-agent isolation is essential: one client's interaction history should never bleed into another's context.
+
+ACTION STEP THIS WEEK
+
+Audit one of your current Claude workflows. How many tokens are you burning on context that's no longer relevant? Add a manual compaction checkpoint at the halfway point of your longest sessions. If you're using Claude Code agents, review whether sub-agents could handle isolated tasks more efficiently.
+
+BEST QUOTE
+
+"The 1 million token window is insurance, not a goal to fill."
+
+---
+
+## [How to Get Your Claude Wrapped 2026](https://www.youtube.com/shorts/A_bVS6B_Ll8)
+*December 2, 2026*
+
+WHAT IT'S ABOUT
+
+A short tutorial on accessing Claude's Spotify-style year-end usage summary — showing total conversations, tokens used, top use cases, and peak hours. Useful for understanding where your AI capacity is actually going.
+
+THE KEY POINTS
+
+- Anthropic released **Claude Wrapped** — a personalized year-end usage report for Claude users
+- Shows total conversations, tokens consumed, top use cases, most active hours
+- Based on broader usage data: 57% of Claude use is augmentation (back-and-forth), 43% automation (task completed solo)
+- Coding remains the top use case across Claude's user base
+
+HOW THIS APPLIES TO AI REAL ESTATE
+
+Your own Claude Wrapped tells you exactly where you're spending AI capacity. If your top use cases are email drafts and property descriptions, that's one portfolio to offer clients. If coding leads, that's your automation practice. Run Claude Wrapped for yourself and your clients — it's instant self-audit data for your AI consulting pitch.
+
+ACTION STEP THIS WEEK
+
+Check your Claude Wrapped this week. Screenshot the key metrics. Build them into a "my AI ROI" slide showing clients how much work you've delegated to AI this year — conversations, tasks automated, and estimated hours saved.
+
+---
+
+## [Get ChatGPT and Codex on Your Desktop](https://www.youtube.com/shorts/_gnKuGCk850)
+*December 2, 2026*
+
+WHAT IT'S ABOUT
+
+A quick short showing how to install the ChatGPT desktop app that now bundles Codex — OpenAI's coding agent — on Mac, Windows, and Linux. This is the tool that competes most directly with Claude Code on the desktop.
+
+THE KEY POINTS
+
+- **ChatGPT and Codex are now one app** — available on Mac, Windows, and Linux (preview) as the unified ChatGPT desktop
+- OpenAI folded the standalone Codex app into ChatGPT desktop mid-2026
+- **Install in two steps**: download ChatGPT desktop → switch to Codex mode from the menu
+- Windows: also via `winget install --id 9PLM9XGG6VKS -s msstore`
+
+HOW THIS APPLIES TO AI REAL ESTATE
+
+Your clients who use Windows or Mac PCs now have both ChatGPT and a coding-capable agent one download away. When pitching Claude Code-based tools, acknowledge this — but position Claude Code's strength: it's tighter, more controllable, and better suited to agentic workflows that need hooks, CLAUDE.md rules, and permission controls. ChatGPT/Codex is a generalist; your Claude-based setup is purpose-built.
+
+ACTION STEP THIS WEEK
+
+Download the ChatGPT desktop app and test it on one task you currently use Claude Code for. Document the difference in output quality, speed, and controllability. Use this as your competitive intel when client conversations turn to "why not just use ChatGPT?"
+
+---
+
 # Nate Herk Analysis — December 02, 2026
 
 ## [I Tried to Make Claude Go Rogue 100 Times](https://www.youtube.com/watch?v=5Yco9lHkNG8)
