@@ -1,7 +1,7 @@
-# Run 2026-12-07 23:24 UTC
+# Run 2026-12-08 08:42 UTC
 ```
 === RSS probe ===
-HTTP 200 size=28153
+HTTP 200 size=28155
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
  <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC2ojq-nuP8ceeHqiroeKhBA"/>
@@ -10,9 +10,9 @@ HTTP 200 size=28153
  <title>Nate Herk | AI 
 --- analyzer output ---
 🎬 Nate Herks Video Analyzer Started
-⏰ Time: 2026-12-07T23:24:39.204465
+⏰ Time: 2026-12-08T08:42:42.277467
    🔑 Using YouTube cookies for RSS feed (2995 chars)
-   RSS feed HTTP 200, 28153 bytes
+   RSS feed HTTP 200, 28155 bytes
    ✅ RSS feed returned 15 entries
 📺 Found 15 recent videos in feed
    📅 hB5sq4QV6NA published 2026-12-07 — NEW
@@ -59,7 +59,7 @@ HTTP 200 size=28153
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
 ⚠️  Transcript fetch failed for https://www.youtube.com/shorts/IexHFMKgfKE: RequestBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] IexHFMKgfKE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] IexHFMKgfKE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-
 ⚠️  Could not get transcript
 ⚠️  No videos were successfully analyzed
 ```
