@@ -1,7 +1,7 @@
-# Run 2026-12-08 20:57 UTC
+# Run 2026-12-09 05:15 UTC
 ```
 === RSS probe ===
-HTTP 200 size=26186
+HTTP 200 size=27530
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
  <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC2ojq-nuP8ceeHqiroeKhBA"/>
@@ -10,17 +10,25 @@ HTTP 200 size=26186
  <title>Nate Herk | AI 
 --- analyzer output ---
 🎬 Nate Herks Video Analyzer Started
-⏰ Time: 2026-12-08T20:57:41.981604
+⏰ Time: 2026-12-09T05:14:53.230229
    🔑 Using YouTube cookies for RSS feed (2995 chars)
-   RSS feed HTTP 200, 26186 bytes
+   RSS feed HTTP 200, 27530 bytes
    ✅ RSS feed returned 15 entries
 📺 Found 15 recent videos in feed
+   📅 7DuqiSJj5kA published 2026-12-09 — NEW
    📅 P9YaRyvQHt0 published 2026-12-08 — NEW
    📅 AWKnQEPqkmk published 2026-12-08 — NEW
    📅 BNBex2O6hG4 published 2026-12-08 — NEW
    📅 hB5sq4QV6NA published 2026-12-07 — NEW
-   📅 cSZlKTpLZWw published 2026-12-07 — NEW
 📹 Found 5 new video(s)
+
+🔍 Analyzing: Nano Banana 3 Just Changed Claude Web Design Forev...
+   🔑 Using YouTube cookies (2995 chars)
+   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
+⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=7DuqiSJj5kA: RequestBlocked: youtube_transcript_api._errors
+   🔄 Trying yt-dlp for transcript...
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] 7DuqiSJj5kA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
+⚠️  Could not get transcript
 
 🔍 Analyzing: Nano Banana 3 is a Huge Upgrade...
    🔑 Using YouTube cookies (2995 chars)
@@ -35,7 +43,7 @@ HTTP 200 size=26186
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
 ⚠️  Transcript fetch failed for https://www.youtube.com/shorts/AWKnQEPqkmk: RequestBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] AWKnQEPqkmk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] AWKnQEPqkmk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-
 ⚠️  Could not get transcript
 
 🔍 Analyzing: The 10 AI Skills That Will Create Millionaires in ...
@@ -52,14 +60,6 @@ HTTP 200 size=26186
 ⚠️  Transcript fetch failed for https://www.youtube.com/shorts/hB5sq4QV6NA: RequestBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
    ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] hB5sq4QV6NA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
-⚠️  Could not get transcript
-
-🔍 Analyzing: AI Filmmaker Explains: AI Video Is the Biggest Opp...
-   🔑 Using YouTube cookies (2995 chars)
-   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
-⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=cSZlKTpLZWw: RequestBlocked: youtube_transcript_api._errors
-   🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] cSZlKTpLZWw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
 ⚠️  Could not get transcript
 ⚠️  No videos were successfully analyzed
 ```
