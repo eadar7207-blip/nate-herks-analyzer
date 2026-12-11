@@ -1,7 +1,7 @@
-# Run 2026-12-11 02:03 UTC
+# Run 2026-12-11 18:43 UTC
 ```
 === RSS probe ===
-HTTP 200 size=27554
+HTTP 200 size=28857
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
  <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC2ojq-nuP8ceeHqiroeKhBA"/>
@@ -10,15 +10,40 @@ HTTP 200 size=27554
  <title>Nate Herk | AI 
 --- analyzer output ---
 🎬 Nate Herks Video Analyzer Started
-⏰ Time: 2026-12-11T02:03:53.219268
+⏰ Time: 2026-12-11T18:43:38.147213
    🔑 Using YouTube cookies for RSS feed (2995 chars)
-   RSS feed HTTP 200, 27554 bytes
+   RSS feed HTTP 200, 27301 bytes
    ✅ RSS feed returned 15 entries
 📺 Found 15 recent videos in feed
+   📅 2JkwwF5GUXo published 2026-12-11 — NEW
+   📅 sFh7FKzYMlQ published 2026-12-11 — NEW
+   📅 tDE2FVehUw4 published 2026-12-11 — NEW
    📅 epWzsTTrEBQ published 2026-12-09 — already processed
    📅 QvQciQvf9Zo published 2026-12-09 — already processed
-   📅 7DuqiSJj5kA published 2026-12-09 — already processed
-   📅 P9YaRyvQHt0 published 2026-12-08 — already processed
-   📅 AWKnQEPqkmk published 2026-12-08 — already processed
-✨ No new videos to analyze
+📹 Found 3 new video(s)
+
+🔍 Analyzing: Where Do Your Claude Prompts Actually Go?...
+   🔑 Using YouTube cookies (2995 chars)
+   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
+⚠️  Transcript fetch failed for https://www.youtube.com/shorts/2JkwwF5GUXo: RequestBlocked: youtube_transcript_api._errors
+   🔄 Trying yt-dlp for transcript...
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] 2JkwwF5GUXo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
+⚠️  Could not get transcript
+
+🔍 Analyzing: Install A Full, Agentic Marketing Team...
+   🔑 Using YouTube cookies (2995 chars)
+   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
+⚠️  Transcript fetch failed for https://www.youtube.com/shorts/sFh7FKzYMlQ: RequestBlocked: youtube_transcript_api._errors
+   🔄 Trying yt-dlp for transcript...
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] sFh7FKzYMlQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
+⚠️  Could not get transcript
+
+🔍 Analyzing: Master 97% of Claude Duet in Under 23 Minutes...
+   🔑 Using YouTube cookies (2995 chars)
+   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
+⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=tDE2FVehUw4: RequestBlocked: youtube_transcript_api._errors
+   🔄 Trying yt-dlp for transcript...
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] tDE2FVehUw4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
+⚠️  Could not get transcript
+⚠️  No videos were successfully analyzed
 ```
