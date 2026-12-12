@@ -1,7 +1,7 @@
-# Run 2026-12-11 18:43 UTC
+# Run 2026-12-12 09:57 UTC
 ```
 === RSS probe ===
-HTTP 200 size=28857
+HTTP 200 size=26098
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
  <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC2ojq-nuP8ceeHqiroeKhBA"/>
@@ -10,17 +10,41 @@ HTTP 200 size=28857
  <title>Nate Herk | AI 
 --- analyzer output ---
 🎬 Nate Herks Video Analyzer Started
-⏰ Time: 2026-12-11T18:43:38.147213
+⏰ Time: 2026-12-12T09:57:28.126100
    🔑 Using YouTube cookies for RSS feed (2995 chars)
-   RSS feed HTTP 200, 27301 bytes
+   RSS feed HTTP 200, 26098 bytes
    ✅ RSS feed returned 15 entries
 📺 Found 15 recent videos in feed
+   📅 XubpWLQbqZg published 2026-12-11 — NEW
+   📅 c8Y0PckYY-s published 2026-12-11 — NEW
+   📅 5AqzDrkdgh0 published 2026-12-11 — NEW
    📅 2JkwwF5GUXo published 2026-12-11 — NEW
    📅 sFh7FKzYMlQ published 2026-12-11 — NEW
-   📅 tDE2FVehUw4 published 2026-12-11 — NEW
-   📅 epWzsTTrEBQ published 2026-12-09 — already processed
-   📅 QvQciQvf9Zo published 2026-12-09 — already processed
-📹 Found 3 new video(s)
+📹 Found 5 new video(s)
+
+🔍 Analyzing: GPT-6.3 Astra is the 3d KING...
+   🔑 Using YouTube cookies (2995 chars)
+   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
+⚠️  Transcript fetch failed for https://www.youtube.com/shorts/XubpWLQbqZg: RequestBlocked: youtube_transcript_api._errors
+   🔄 Trying yt-dlp for transcript...
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] XubpWLQbqZg: Sign in to confirm you're human. This helps protect our community from bots. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl
+⚠️  Could not get transcript
+
+🔍 Analyzing: I Tested GPT-6.3 Astra. What You Need to Know....
+   🔑 Using YouTube cookies (2995 chars)
+   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
+⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=c8Y0PckYY-s: RequestBlocked: youtube_transcript_api._errors
+   🔄 Trying yt-dlp for transcript...
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] c8Y0PckYY-s: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
+⚠️  Could not get transcript
+
+🔍 Analyzing: GPT-6.3 Astra Is Here!...
+   🔑 Using YouTube cookies (2995 chars)
+   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
+⚠️  Transcript fetch failed for https://www.youtube.com/shorts/5AqzDrkdgh0: RequestBlocked: youtube_transcript_api._errors
+   🔄 Trying yt-dlp for transcript...
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] 5AqzDrkdgh0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
+⚠️  Could not get transcript
 
 🔍 Analyzing: Where Do Your Claude Prompts Actually Go?...
    🔑 Using YouTube cookies (2995 chars)
@@ -36,14 +60,6 @@ HTTP 200 size=28857
 ⚠️  Transcript fetch failed for https://www.youtube.com/shorts/sFh7FKzYMlQ: RequestBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
    ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] sFh7FKzYMlQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
-⚠️  Could not get transcript
-
-🔍 Analyzing: Master 97% of Claude Duet in Under 23 Minutes...
-   🔑 Using YouTube cookies (2995 chars)
-   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
-⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=tDE2FVehUw4: RequestBlocked: youtube_transcript_api._errors
-   🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] tDE2FVehUw4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
 ⚠️  Could not get transcript
 ⚠️  No videos were successfully analyzed
 ```
