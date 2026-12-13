@@ -1,7 +1,7 @@
-# Run 2026-12-12 09:57 UTC
+# Run 2026-12-13 01:41 UTC
 ```
 === RSS probe ===
-HTTP 200 size=26098
+HTTP 200 size=26101
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
  <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC2ojq-nuP8ceeHqiroeKhBA"/>
@@ -10,9 +10,9 @@ HTTP 200 size=26098
  <title>Nate Herk | AI 
 --- analyzer output ---
 🎬 Nate Herks Video Analyzer Started
-⏰ Time: 2026-12-12T09:57:28.126100
+⏰ Time: 2026-12-13T01:41:37.814477
    🔑 Using YouTube cookies for RSS feed (2995 chars)
-   RSS feed HTTP 200, 26098 bytes
+   RSS feed HTTP 200, 26101 bytes
    ✅ RSS feed returned 15 entries
 📺 Found 15 recent videos in feed
    📅 XubpWLQbqZg published 2026-12-11 — NEW
@@ -27,7 +27,7 @@ HTTP 200 size=26098
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
 ⚠️  Transcript fetch failed for https://www.youtube.com/shorts/XubpWLQbqZg: RequestBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] XubpWLQbqZg: Sign in to confirm you're human. This helps protect our community from bots. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] XubpWLQbqZg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
 ⚠️  Could not get transcript
 
 🔍 Analyzing: I Tested GPT-6.3 Astra. What You Need to Know....
