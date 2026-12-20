@@ -1,7 +1,7 @@
-# Run 2026-12-20 13:51 UTC
+# Run 2026-12-20 17:59 UTC
 ```
 === RSS probe ===
-HTTP 200 size=30518
+HTTP 200 size=31024
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
  <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC2ojq-nuP8ceeHqiroeKhBA"/>
@@ -10,56 +10,56 @@ HTTP 200 size=30518
  <title>Nate Herk | AI 
 --- analyzer output ---
 🎬 Nate Herks Video Analyzer Started
-⏰ Time: 2026-12-20T13:51:18.792400
+⏰ Time: 2026-12-20T17:59:31.851396
    🔑 Using YouTube cookies for RSS feed (2995 chars)
-   RSS feed HTTP 200, 30518 bytes
+   RSS feed HTTP 200, 31024 bytes
    ✅ RSS feed returned 15 entries
 📺 Found 15 recent videos in feed
+   📅 xrNpxpGz_os published 2026-12-20 — NEW
    📅 9WxDKVf3DWY published 2026-12-19 — NEW
    📅 p6BOTeBdMWQ published 2026-12-19 — NEW
    📅 K18gbE4VI6Q published 2026-12-18 — NEW
    📅 cBf_vImVP10 published 2026-12-18 — NEW
-   📅 CXk6RzbaDJE published 2026-12-18 — NEW
 📹 Found 5 new video(s)
+
+🔍 Analyzing: I Tested 7 Github Repos the FBI Wishes It Could Ba...
+   🔑 Using YouTube cookies (2995 chars)
+   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
+⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=xrNpxpGz_os: IpBlocked: youtube_transcript_api._errors
+   🔄 Trying yt-dlp for transcript...
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] xrNpxpGz_os: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
+⚠️  Could not get transcript
 
 🔍 Analyzing: I'm Begging You To Start Using Claude's New Projec...
    🔑 Using YouTube cookies (2995 chars)
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
-⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=9WxDKVf3DWY: VideoUnplayable: youtube_transcript_api._errors
+⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=9WxDKVf3DWY: IpBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] 9WxDKVf3DWY: Video unavailable. This content isn’t available.
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] 9WxDKVf3DWY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
 ⚠️  Could not get transcript
 
 🔍 Analyzing: I asked n8n's founder if they panicked because of ...
    🔑 Using YouTube cookies (2995 chars)
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
-⚠️  Transcript fetch failed for https://www.youtube.com/shorts/p6BOTeBdMWQ: VideoUnplayable: youtube_transcript_api._errors
+⚠️  Transcript fetch failed for https://www.youtube.com/shorts/p6BOTeBdMWQ: IpBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] p6BOTeBdMWQ: Video unavailable. This content isn’t available.
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] p6BOTeBdMWQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
 ⚠️  Could not get transcript
 
 🔍 Analyzing: GPT Live 1.2 is INSANELY good...
    🔑 Using YouTube cookies (2995 chars)
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
-⚠️  Transcript fetch failed for https://www.youtube.com/shorts/K18gbE4VI6Q: VideoUnplayable: youtube_transcript_api._errors
+⚠️  Transcript fetch failed for https://www.youtube.com/shorts/K18gbE4VI6Q: IpBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] K18gbE4VI6Q: Video unavailable. This content isn’t available.
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] K18gbE4VI6Q: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
 ⚠️  Could not get transcript
 
 🔍 Analyzing: OpenAI Just Changed How We Use AI Forever...
    🔑 Using YouTube cookies (2995 chars)
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
-⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=cBf_vImVP10: VideoUnplayable: youtube_transcript_api._errors
+⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=cBf_vImVP10: IpBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] cBf_vImVP10: Video unavailable. This content isn’t available.
-⚠️  Could not get transcript
-
-🔍 Analyzing: Manage Every Agent (And Team Member) From One App...
-   🔑 Using YouTube cookies (2995 chars)
-   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
-⚠️  Transcript fetch failed for https://www.youtube.com/shorts/CXk6RzbaDJE: VideoUnplayable: youtube_transcript_api._errors
-   🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] CXk6RzbaDJE: Video unavailable. This content isn’t available.
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] cBf_vImVP10: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
 ⚠️  Could not get transcript
 ⚠️  No videos were successfully analyzed
 ```
