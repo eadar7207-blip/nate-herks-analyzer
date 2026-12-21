@@ -1,4 +1,4 @@
-# Run 2026-12-21 00:49 UTC
+# Run 2026-12-21 06:31 UTC
 ```
 === RSS probe ===
 HTTP 200 size=31028
@@ -10,7 +10,7 @@ HTTP 200 size=31028
  <title>Nate Herk | AI 
 --- analyzer output ---
 🎬 Nate Herks Video Analyzer Started
-⏰ Time: 2026-12-21T00:47:20.966682
+⏰ Time: 2026-12-21T06:31:09.778820
    🔑 Using YouTube cookies for RSS feed (2995 chars)
    RSS feed HTTP 200, 31028 bytes
    ✅ RSS feed returned 15 entries
@@ -27,7 +27,7 @@ HTTP 200 size=31028
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
 ⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=xrNpxpGz_os: IpBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] xrNpxpGz_os: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] xrNpxpGz_os: This content isn’t available.
 ⚠️  Could not get transcript
 
 🔍 Analyzing: I'm Begging You To Start Using Claude's New Projec...
@@ -35,7 +35,7 @@ HTTP 200 size=31028
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
 ⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=9WxDKVf3DWY: IpBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] 9WxDKVf3DWY: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] 9WxDKVf3DWY: This content isn’t available.
 ⚠️  Could not get transcript
 
 🔍 Analyzing: I asked n8n's founder if they panicked because of ...
@@ -43,7 +43,7 @@ HTTP 200 size=31028
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
 ⚠️  Transcript fetch failed for https://www.youtube.com/shorts/p6BOTeBdMWQ: IpBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] p6BOTeBdMWQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] p6BOTeBdMWQ: This content isn’t available.
 ⚠️  Could not get transcript
 
 🔍 Analyzing: GPT Live 1.2 is INSANELY good...
@@ -51,7 +51,7 @@ HTTP 200 size=31028
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
 ⚠️  Transcript fetch failed for https://www.youtube.com/shorts/K18gbE4VI6Q: IpBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] K18gbE4VI6Q: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] K18gbE4VI6Q: This content isn’t available.
 ⚠️  Could not get transcript
 
 🔍 Analyzing: OpenAI Just Changed How We Use AI Forever...
@@ -59,7 +59,7 @@ HTTP 200 size=31028
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
 ⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=cBf_vImVP10: IpBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] cBf_vImVP10: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] cBf_vImVP10: This content isn’t available.
 ⚠️  Could not get transcript
 ⚠️  No videos were successfully analyzed
 ```
