@@ -1,7 +1,7 @@
-# Run 2026-12-24 03:46 UTC
+# Run 2026-12-24 10:59 UTC
 ```
 === RSS probe ===
-HTTP 200 size=29332
+HTTP 200 size=29335
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
  <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC2ojq-nuP8ceeHqiroeKhBA"/>
@@ -10,9 +10,9 @@ HTTP 200 size=29332
  <title>Nate Herk | AI 
 --- analyzer output ---
 🎬 Nate Herks Video Analyzer Started
-⏰ Time: 2026-12-24T03:46:00.395214
+⏰ Time: 2026-12-24T10:59:19.177491
    🔑 Using YouTube cookies for RSS feed (2995 chars)
-   RSS feed HTTP 200, 29332 bytes
+   RSS feed HTTP 200, 29335 bytes
    ✅ RSS feed returned 15 entries
 📺 Found 15 recent videos in feed
    📅 -_oJISSTDUU published 2026-12-23 — NEW
