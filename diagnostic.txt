@@ -1,4 +1,4 @@
-# Run 2026-12-26 19:09 UTC
+# Run 2026-12-26 23:09 UTC
 ```
 === RSS probe ===
 HTTP 200 size=29194
@@ -10,7 +10,7 @@ HTTP 200 size=29194
  <title>Nate Herk | AI 
 --- analyzer output ---
 🎬 Nate Herks Video Analyzer Started
-⏰ Time: 2026-12-26T19:09:09.025641
+⏰ Time: 2026-12-26T23:09:14.178044
    🔑 Using YouTube cookies for RSS feed (2995 chars)
    RSS feed HTTP 200, 29194 bytes
    ✅ RSS feed returned 15 entries
@@ -43,7 +43,7 @@ HTTP 200 size=29194
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
 ⚠️  Transcript fetch failed for https://www.youtube.com/shorts/F3jDSASTx6w: RequestBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] F3jDSASTx6w: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] F3jDSASTx6w: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
 ⚠️  Could not get transcript
 
 🔍 Analyzing: I Had Opus 5.6 Build Me the Same Game at Every Eff...
