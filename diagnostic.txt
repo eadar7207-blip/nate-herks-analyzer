@@ -1,4 +1,4 @@
-# Run 2026-12-25 21:42 UTC
+# Run 2026-12-26 01:52 UTC
 ```
 === RSS probe ===
 HTTP 200 size=29218
@@ -10,7 +10,7 @@ HTTP 200 size=29218
  <title>Nate Herk | AI 
 --- analyzer output ---
 🎬 Nate Herks Video Analyzer Started
-⏰ Time: 2026-12-25T21:42:10.643867
+⏰ Time: 2026-12-26T01:52:25.931396
    🔑 Using YouTube cookies for RSS feed (2995 chars)
    RSS feed HTTP 200, 29218 bytes
    ✅ RSS feed returned 15 entries
@@ -51,7 +51,7 @@ HTTP 200 size=29218
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
 ⚠️  Transcript fetch failed for https://www.youtube.com/shorts/yZc4JE444FM: RequestBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] yZc4JE444FM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] yZc4JE444FM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
 ⚠️  Could not get transcript
 
 🔍 Analyzing: Claude Code's Creator Just Revealed How He ACTUALL...
