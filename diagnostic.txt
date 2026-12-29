@@ -1,4 +1,4 @@
-# Run 2026-12-28 19:29 UTC
+# Run 2026-12-29 02:38 UTC
 ```
 === RSS probe ===
 HTTP 200 size=29174
@@ -10,7 +10,7 @@ HTTP 200 size=29174
  <title>Nate Herk | AI 
 --- analyzer output ---
 🎬 Nate Herks Video Analyzer Started
-⏰ Time: 2026-12-28T19:29:46.835793
+⏰ Time: 2026-12-29T02:38:28.292754
    🔑 Using YouTube cookies for RSS feed (2995 chars)
    RSS feed HTTP 200, 29174 bytes
    ✅ RSS feed returned 15 entries
