@@ -1,7 +1,7 @@
-# Run 2026-12-31 15:48 UTC
+# Run 2026-12-31 21:36 UTC
 ```
 === RSS probe ===
-HTTP 200 size=26325
+HTTP 200 size=27209
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
  <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC2ojq-nuP8ceeHqiroeKhBA"/>
@@ -10,17 +10,25 @@ HTTP 200 size=26325
  <title>Nate Herk | AI 
 --- analyzer output ---
 🎬 Nate Herks Video Analyzer Started
-⏰ Time: 2026-12-31T15:48:43.532810
+⏰ Time: 2026-12-31T21:36:12.978086
    🔑 Using YouTube cookies for RSS feed (2995 chars)
-   RSS feed HTTP 200, 26325 bytes
+   RSS feed HTTP 200, 27209 bytes
    ✅ RSS feed returned 15 entries
 📺 Found 15 recent videos in feed
+   📅 7act2C9Vwm0 published 2026-12-31 — NEW
    📅 3OdBShBpdpE published 2026-12-31 — NEW
    📅 yqNgV3vsnsY published 2026-12-31 — NEW
    📅 9Fh08Al6QiA published 2026-12-31 — NEW
    📅 xvAwwZyyz0A published 2026-12-30 — NEW
-   📅 koGxM6asj0U published 2026-12-29 — NEW
 📹 Found 5 new video(s)
+
+🔍 Analyzing: Y Combinator CEO Explains: The New Rules of Buildi...
+   🔑 Using YouTube cookies (2995 chars)
+   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
+⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=7act2C9Vwm0: RequestBlocked: youtube_transcript_api._errors
+   🔄 Trying yt-dlp for transcript...
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] 7act2C9Vwm0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
+⚠️  Could not get transcript
 
 🔍 Analyzing: Anthropic Just Lost $200 Billion in 2 Days...
    🔑 Using YouTube cookies (2995 chars)
@@ -51,15 +59,7 @@ HTTP 200 size=26325
    ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
 ⚠️  Transcript fetch failed for https://www.youtube.com/shorts/xvAwwZyyz0A: RequestBlocked: youtube_transcript_api._errors
    🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] xvAwwZyyz0A: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
-⚠️  Could not get transcript
-
-🔍 Analyzing: These 5 Claude Skills Are the New SEO...
-   🔑 Using YouTube cookies (2995 chars)
-   ⚠️  No PROXY_URL set — GitHub Actions IPs are blocked by YouTube
-⚠️  Transcript fetch failed for https://www.youtube.com/watch?v=koGxM6asj0U: RequestBlocked: youtube_transcript_api._errors
-   🔄 Trying yt-dlp for transcript...
-   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] koGxM6asj0U: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
+   ⚠️  yt-dlp found no VTT file. stderr: ERROR: [youtube] xvAwwZyyz0A: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-
 ⚠️  Could not get transcript
 ⚠️  No videos were successfully analyzed
 ```
